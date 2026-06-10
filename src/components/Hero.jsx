@@ -17,12 +17,12 @@ const Hero = ({darkMode, setDarkMode}) => {
             </p>
 
             <p className="mt-4 max-w-xl ">
-              React Developer skilled in React.js, JavaScript, and responsive UI design with a focus on building clean, user-friendly, and real-world web applications.
+             I am a React Developer skilled in React.js, JavaScript, and modern UI design. I enjoy building responsive and user-friendly web applications and continuously improving my development skills.
             </p>
 
             <div className="mt-6">
               <a
-                href="#projects"
+                href="/Projects"
                 className="bg-[#4a2582] text-white px-6 py-3 rounded-lg hover:bg-[#361a5f] transition"
               >
                 View Projects

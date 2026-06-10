@@ -11,7 +11,7 @@ const About = () => {
 
         {/* Intro text */}
         <p className="text-gray-300 text-base md:text-lg leading-relaxed text-center">
-          I am a passionate <span className="text-cyan-400 font-semibold">React Developer</span> 
+          I am a passionate <span className="text-cyan-400 font-semibold">React Developer </span> 
           focused on building responsive, high-performance and modern web applications.
         </p>
 
@@ -30,7 +30,7 @@ const About = () => {
 
           <div className="p-4 bg-[#0f1f24] rounded-xl border border-[#1f3a42] hover:scale-105 transition">
             <h3 className="font-semibold text-cyan-400">Learning</h3>
-            <p className="text-sm text-gray-400 mt-1">World Class react development </p>
+            <p className="text-sm text-gray-400 mt-1">World Class React development </p>
           </div>
 
         </div>

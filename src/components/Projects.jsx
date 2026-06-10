@@ -10,7 +10,7 @@ const Projects = () => {
       title: "Amazon Clone",
       link: "https://spectacular-amazonbyrajanshukla.netlify.app/",
       desc: "E-commerce UI clone with modern layout.",
-      tech: "React, Tailwind CSS",
+      tech: "HTML5, Vanilla CSS",
     },
     {
       title: "React Tailwind Project",
