@@ -4,3 +4,17 @@
     background-color: black;
     color: white;
 }
+
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.slow-spin {
+  animation: slowSpin 8s linear infinite;
+}
